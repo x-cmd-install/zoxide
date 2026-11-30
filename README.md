@@ -14,11 +14,11 @@ x install zoxide
 
 ## Code insight
 
-Total: **3,977** lines of code across **29** files in the top 5 languages.
+Total: **4,022** lines of code across **29** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,217 | 89 | 385 | 25 |
+| Rust | 2,263 | 83 | 384 | 25 |
 | Sh | 414 | 24 | 28 | 1 |
 | TypeScript | 392 | 0 | 1 | 1 |
 | Bash | 345 | 0 | 3 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.10.0` (2026-07-04)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-11-30
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 40,845 · **Forks**: 1,016 · **Open issues**: 763 · **Contributors**: 121
+- **Stars**: 40,870 · **Forks**: 1,021 · **Open issues**: 763 · **Contributors**: 122
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 301 · **Open PRs**: 64 · **Closed issues**: 662 · **Open issues**: 101 · **Commits**: 668
+- **Releases**: 38 · **Merged PRs**: 310 · **Open PRs**: 65 · **Closed issues**: 662 · **Open issues**: 101 · **Commits**: 677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 10 | 11 | 2 | 3 | 12 |
-| last60d | 2026-09-30 | 0 | 28 | 23 | 7 | 5 | 30 |
-| 90d | 2026-08-31 | 0 | 32 | 29 | 7 | 8 | 36 |
-| last180d | 2026-06-02 | 1 | 45 | 40 | 19 | 9 | 67 |
-| 360d | 2025-12-04 | 2 | 61 | 48 | 41 | 20 | 91 |
-| last720d | 2024-12-09 | 4 | 98 | 60 | 129 | 40 | 153 |
+| 30d | 2026-10-31 | 0 | 18 | 13 | 2 | 3 | 21 |
+| last60d | 2026-10-01 | 0 | 35 | 23 | 6 | 5 | 35 |
+| 90d | 2026-09-01 | 0 | 41 | 30 | 7 | 8 | 44 |
+| last180d | 2026-06-03 | 1 | 54 | 41 | 19 | 9 | 76 |
+| 360d | 2025-12-05 | 2 | 70 | 49 | 41 | 20 | 100 |
+| last720d | 2024-12-10 | 4 | 107 | 61 | 128 | 40 | 162 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for zoxide lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:29:55Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:53:57Z._
