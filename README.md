@@ -42,50 +42,50 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.10.0` (2026-07-04)
-- **Last commit**: 2026-12-01
+- **Latest**: `v0.11.0` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 40,960 · **Forks**: 1,030 · **Open issues**: 763 · **Contributors**: 122
+- **Stars**: 40,991 · **Forks**: 1,040 · **Open issues**: 763 · **Contributors**: 122
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 312 · **Open PRs**: 66 · **Closed issues**: 662 · **Open issues**: 101 · **Commits**: 679
+- **Releases**: 39 · **Merged PRs**: 312 · **Open PRs**: 66 · **Closed issues**: 662 · **Open issues**: 101 · **Commits**: 680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 18 | 13 | 2 | 3 | 23 |
-| last60d | 2026-10-03 | 0 | 36 | 24 | 5 | 5 | 37 |
-| 90d | 2026-09-03 | 0 | 43 | 31 | 7 | 7 | 46 |
-| last180d | 2026-06-05 | 1 | 56 | 42 | 19 | 9 | 78 |
-| 360d | 2025-12-07 | 2 | 72 | 50 | 41 | 20 | 102 |
-| last720d | 2024-12-12 | 4 | 109 | 62 | 128 | 40 | 164 |
+| 30d | 2026-11-04 | 1 | 17 | 13 | 2 | 3 | 24 |
+| last60d | 2026-10-05 | 1 | 36 | 24 | 5 | 5 | 38 |
+| 90d | 2026-09-05 | 1 | 43 | 30 | 7 | 6 | 47 |
+| last180d | 2026-06-07 | 2 | 56 | 42 | 19 | 9 | 79 |
+| 360d | 2025-12-09 | 3 | 72 | 50 | 41 | 20 | 103 |
+| last720d | 2024-12-14 | 5 | 109 | 62 | 127 | 39 | 165 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [zoxide-0.10.0-aarch64-apple-darwin.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-apple-darwin.tar.gz) | 471.4 KiB | `native/darwin/arm64` |
-| [zoxide-0.10.0-aarch64-linux-android.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-linux-android.tar.gz) | 488.6 KiB | `native/linux/arm64` |
-| [zoxide-0.10.0-aarch64-pc-windows-msvc.zip](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-pc-windows-msvc.zip) | 497.0 KiB | `native/win/arm64` |
-| [zoxide-0.10.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-aarch64-unknown-linux-musl.tar.gz) | 538.2 KiB | `native/linux/arm64/musl` |
-| [zoxide-0.10.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-arm-unknown-linux-musleabihf.tar.gz) | 551.1 KiB | `native/linux/arm/musl` |
-| [zoxide-0.10.0-armv7-linux-androideabi.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-armv7-linux-androideabi.tar.gz) | 453.3 KiB | `native/linux/arm` |
-| [zoxide-0.10.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-armv7-unknown-linux-musleabihf.tar.gz) | 539.4 KiB | `native/linux/arm/musl` |
-| [zoxide-0.10.0-i686-unknown-linux-musl.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-i686-unknown-linux-musl.tar.gz) | 582.5 KiB | `native/linux/x86/musl` |
-| [zoxide-0.10.0-riscv64gc-unknown-linux-musl.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-riscv64gc-unknown-linux-musl.tar.gz) | 507.6 KiB | `native/linux/riscv64/musl` |
-| [zoxide-0.10.0-x86_64-apple-darwin.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-apple-darwin.tar.gz) | 505.3 KiB | `native/darwin/x64` |
-| [zoxide-0.10.0-x86_64-pc-windows-msvc.zip](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-pc-windows-msvc.zip) | 532.9 KiB | `native/win/x64` |
-| [zoxide-0.10.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide-0.10.0-x86_64-unknown-linux-musl.tar.gz) | 577.5 KiB | `native/linux/x64/musl` |
-| [zoxide_0.10.0-1_amd64.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide_0.10.0-1_amd64.deb) | 470.6 KiB | `runtime/deb/amd64` |
-| [zoxide_0.10.0-1_arm64.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide_0.10.0-1_arm64.deb) | 410.8 KiB | `runtime/deb/arm64` |
-| [zoxide_0.10.0-1_armhf.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide_0.10.0-1_armhf.deb) | 413.9 KiB | `runtime/deb/armhf` |
-| [zoxide_0.10.0-1_i386.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide_0.10.0-1_i386.deb) | 484.2 KiB | `runtime/deb/i386` |
-| [zoxide_0.10.0-1_riscv64.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.10.0/zoxide_0.10.0-1_riscv64.deb) | 416.4 KiB | `runtime/deb/riscv64` |
+| [zoxide-0.11.0-aarch64-apple-darwin.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz) | 487.4 KiB | `native/darwin/arm64` |
+| [zoxide-0.11.0-aarch64-linux-android.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-linux-android.tar.gz) | 505.5 KiB | `native/linux/arm64` |
+| [zoxide-0.11.0-aarch64-pc-windows-msvc.zip](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-pc-windows-msvc.zip) | 524.5 KiB | `native/win/arm64` |
+| [zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz) | 552.3 KiB | `native/linux/arm64/musl` |
+| [zoxide-0.11.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-arm-unknown-linux-musleabihf.tar.gz) | 567.0 KiB | `native/linux/arm/musl` |
+| [zoxide-0.11.0-armv7-linux-androideabi.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-armv7-linux-androideabi.tar.gz) | 468.9 KiB | `native/linux/arm` |
+| [zoxide-0.11.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-armv7-unknown-linux-musleabihf.tar.gz) | 557.0 KiB | `native/linux/arm/musl` |
+| [zoxide-0.11.0-i686-unknown-linux-musl.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-i686-unknown-linux-musl.tar.gz) | 595.9 KiB | `native/linux/x86/musl` |
+| [zoxide-0.11.0-riscv64gc-unknown-linux-musl.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-riscv64gc-unknown-linux-musl.tar.gz) | 523.9 KiB | `native/linux/riscv64/musl` |
+| [zoxide-0.11.0-x86_64-apple-darwin.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-apple-darwin.tar.gz) | 519.0 KiB | `native/darwin/x64` |
+| [zoxide-0.11.0-x86_64-pc-windows-msvc.zip](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-pc-windows-msvc.zip) | 565.2 KiB | `native/win/x64` |
+| [zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz) | 590.3 KiB | `native/linux/x64/musl` |
+| [zoxide_0.11.0-1_amd64.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_amd64.deb) | 480.9 KiB | `runtime/deb/amd64` |
+| [zoxide_0.11.0-1_arm64.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_arm64.deb) | 421.8 KiB | `runtime/deb/arm64` |
+| [zoxide_0.11.0-1_armhf.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_armhf.deb) | 426.1 KiB | `runtime/deb/armhf` |
+| [zoxide_0.11.0-1_i386.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_i386.deb) | 494.6 KiB | `runtime/deb/i386` |
+| [zoxide_0.11.0-1_riscv64.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_riscv64.deb) | 430.7 KiB | `runtime/deb/riscv64` |
 
 ## Improve this data
 
@@ -96,4 +96,4 @@ Install metadata for zoxide lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:36:56Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:01:44Z._
