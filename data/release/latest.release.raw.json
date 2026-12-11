@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 499142,
       "digest": "sha256:9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8",
-      "download_count": 3431,
+      "download_count": 3772,
       "created_at": "2026-12-03T10:16:06Z",
       "updated_at": "2026-12-03T10:16:06Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 517649,
       "digest": "sha256:1ab4d72146fce20c134f232a379157ba018804b5c016df90d9b3fe2da1a1be30",
-      "download_count": 51,
+      "download_count": 60,
       "created_at": "2026-12-03T10:17:23Z",
       "updated_at": "2026-12-03T10:17:23Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-linux-android.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 537110,
       "digest": "sha256:210038c6290280dacb5c7bc2d35a1da2dc22a2fc3d315b9f61e3cb2331fafd37",
-      "download_count": 194,
+      "download_count": 243,
       "created_at": "2026-12-03T10:16:38Z",
       "updated_at": "2026-12-03T10:16:38Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-pc-windows-msvc.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 565550,
       "digest": "sha256:e45793bd38b9ef8aedfda080180a8e34a34ff09a66b0c01f4c610d7ef0ee1bf5",
-      "download_count": 3200,
+      "download_count": 3697,
       "created_at": "2026-12-03T10:16:26Z",
       "updated_at": "2026-12-03T10:16:27Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 580625,
       "digest": "sha256:282d5f8cbd147b3b42a237d2fc9a744fe582e62cb00d25fea27447197cbfde19",
-      "download_count": 56,
+      "download_count": 61,
       "created_at": "2026-12-03T10:16:15Z",
       "updated_at": "2026-12-03T10:16:16Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-arm-unknown-linux-musleabihf.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 480122,
       "digest": "sha256:8b2320e5652ec220a9e4f8fa2fad703c0b25cb3ea86b24efe33abde388448163",
-      "download_count": 45,
+      "download_count": 51,
       "created_at": "2026-12-03T10:16:39Z",
       "updated_at": "2026-12-03T10:16:39Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-armv7-linux-androideabi.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 570336,
       "digest": "sha256:9c52f6fbe4127eb847480dfb31c8d2dd1fe448058cf2abb98f6d380a1f0625db",
-      "download_count": 72,
+      "download_count": 82,
       "created_at": "2026-12-03T10:16:07Z",
       "updated_at": "2026-12-03T10:16:08Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-armv7-unknown-linux-musleabihf.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 610248,
       "digest": "sha256:cf1a00087b27bafe1f2bd9ff46082830b90d431a0324ad51adebce6ed1e0baf0",
-      "download_count": 112,
+      "download_count": 120,
       "created_at": "2026-12-03T10:16:22Z",
       "updated_at": "2026-12-03T10:16:23Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-i686-unknown-linux-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 536493,
       "digest": "sha256:d09e9c173d1b022ca657ae2b7a8cb69abc5b075d4b0ceb8f208827c82c6da01f",
-      "download_count": 50,
+      "download_count": 55,
       "created_at": "2026-12-03T10:16:13Z",
       "updated_at": "2026-12-03T10:16:14Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-riscv64gc-unknown-linux-musl.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 531505,
       "digest": "sha256:e14c3f17aa93ff5b4478c96ed46fe364b3723a342c8cb2d9255c94b02f75ed76",
-      "download_count": 507,
+      "download_count": 561,
       "created_at": "2026-12-03T10:16:07Z",
       "updated_at": "2026-12-03T10:16:08Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-apple-darwin.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 578744,
       "digest": "sha256:cfc6e70f4daa794502023f90eb810756e678e90c7c98d8b95e55c26daa25c6e8",
-      "download_count": 8589,
+      "download_count": 11489,
       "created_at": "2026-12-03T10:16:35Z",
       "updated_at": "2026-12-03T10:16:36Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-pc-windows-msvc.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 604473,
       "digest": "sha256:566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0",
-      "download_count": 23062,
+      "download_count": 25342,
       "created_at": "2026-12-03T10:16:21Z",
       "updated_at": "2026-12-03T10:16:21Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 492408,
       "digest": "sha256:1d07eb12f37533fae3aa83c2d7d1e6a47fd7ad7e65695de36fb6abdc94a5bd2f",
-      "download_count": 323,
+      "download_count": 363,
       "created_at": "2026-12-03T10:16:21Z",
       "updated_at": "2026-12-03T10:16:21Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_amd64.deb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 431920,
       "digest": "sha256:72375293f2b76780b32402938c2001b31da19d24098cda3e56e880e3ddfeb53d",
-      "download_count": 126,
+      "download_count": 137,
       "created_at": "2026-12-03T10:16:26Z",
       "updated_at": "2026-12-03T10:16:27Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_arm64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 436300,
       "digest": "sha256:2612c207af3a8d3d1b16bb889912542173a52b2978ad79a7fe4cb3a0a35043c8",
-      "download_count": 63,
+      "download_count": 69,
       "created_at": "2026-12-03T10:16:07Z",
       "updated_at": "2026-12-03T10:16:08Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_armhf.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 506440,
       "digest": "sha256:acba1f20a6170775b4941b5ebe8fd810a60f0e997a4cb68c7128ebb423ed5f34",
-      "download_count": 43,
+      "download_count": 49,
       "created_at": "2026-12-03T10:16:22Z",
       "updated_at": "2026-12-03T10:16:22Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_i386.deb"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 441052,
       "digest": "sha256:1682b33f9b85e6924addd5d05b4a58f6a36377ed956110af31065211d3106508",
-      "download_count": 42,
+      "download_count": 47,
       "created_at": "2026-12-03T10:16:13Z",
       "updated_at": "2026-12-03T10:16:14Z",
       "browser_download_url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_riscv64.deb"
