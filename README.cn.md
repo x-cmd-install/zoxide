@@ -48,22 +48,22 @@ x install zoxide
 
 ## 流行度
 
-- **Star**: 41,114 · **Fork**: 1,056 · **开放 issue**: 764 · **贡献者**: 122
+- **Star**: 41,063 · **Fork**: 1,058 · **开放 issue**: 765 · **贡献者**: 122
 
 ## 累计统计
 
-- **发布数**: 39 · **已合并 PR**: 312 · **开放 PR**: 70 · **已关闭 issue**: 664 · **开放 issue**: 100 · **提交数**: 680
+- **发布数**: 39 · **已合并 PR**: 312 · **开放 PR**: 71 · **已关闭 issue**: 664 · **开放 issue**: 101 · **提交数**: 680
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 14 | 17 | 1 | 4 | 18 |
-| last60d | 2026-10-15 | 1 | 33 | 26 | 4 | 5 | 37 |
-| 90d | 2026-09-15 | 1 | 41 | 32 | 7 | 7 | 45 |
-| last180d | 2026-06-17 | 2 | 56 | 46 | 19 | 9 | 79 |
-| 360d | 2025-12-19 | 3 | 70 | 54 | 42 | 19 | 102 |
-| last720d | 2024-12-24 | 5 | 109 | 65 | 127 | 38 | 165 |
+| 30d | 2026-11-15 | 1 | 14 | 18 | 1 | 5 | 18 |
+| last60d | 2026-10-16 | 1 | 32 | 27 | 4 | 6 | 37 |
+| 90d | 2026-09-16 | 1 | 41 | 33 | 7 | 8 | 45 |
+| last180d | 2026-06-18 | 2 | 56 | 47 | 19 | 10 | 79 |
+| 360d | 2025-12-20 | 3 | 70 | 55 | 42 | 20 | 102 |
+| last720d | 2024-12-25 | 5 | 109 | 66 | 127 | 39 | 165 |
 
 ## Release 资产
 
@@ -87,25 +87,6 @@ x install zoxide
 | [zoxide_0.11.0-1_i386.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_i386.deb) | 494.6 KiB | `runtime/deb/i386` |
 | [zoxide_0.11.0-1_riscv64.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_riscv64.deb) | 430.7 KiB | `runtime/deb/riscv64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/zoxide) 上共有 **168** 个发行版报告此项目。**43** 个 ✅ 已是最新上游版本，**98** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.11.0` | ✅ latest |
-| Debian 14 | `0.11.0` | ✅ latest |
-| Debian 13 | `0.9.7` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.9.8` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.9.3` | ⚠️ outdated |
-| Arch | `0.11.0` | ✅ latest |
-| Homebrew | `0.11.0` | ✅ latest |
-| Fedora rawhide | `0.9.9` | ⚠️ outdated |
-| Nix unstable | `0.11.0` | ✅ latest |
-| Void | `0.11.0` | ✅ latest |
-| Alpine edge | `0.9.9` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.10.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 zoxide 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `zoxide` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -115,4 +96,4 @@ zoxide 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:07:23Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:08:09Z._
