@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,063 · **Forks**: 1,058 · **Open issues**: 765 · **Contributors**: 122
+- **Stars**: 41,076 · **Forks**: 1,060 · **Open issues**: 766 · **Contributors**: 122
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 312 · **Open PRs**: 71 · **Closed issues**: 664 · **Open issues**: 101 · **Commits**: 680
+- **Releases**: 39 · **Merged PRs**: 312 · **Open PRs**: 70 · **Closed issues**: 665 · **Open issues**: 101 · **Commits**: 680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 14 | 18 | 1 | 5 | 18 |
-| last60d | 2026-10-16 | 1 | 32 | 27 | 4 | 6 | 37 |
-| 90d | 2026-09-16 | 1 | 41 | 33 | 7 | 8 | 45 |
-| last180d | 2026-06-18 | 2 | 56 | 47 | 19 | 10 | 79 |
-| 360d | 2025-12-20 | 3 | 70 | 55 | 42 | 20 | 102 |
-| last720d | 2024-12-25 | 5 | 109 | 66 | 127 | 39 | 165 |
+| 30d | 2026-11-16 | 1 | 14 | 18 | 2 | 5 | 18 |
+| last60d | 2026-10-17 | 1 | 31 | 25 | 5 | 6 | 37 |
+| 90d | 2026-09-17 | 1 | 41 | 33 | 8 | 8 | 45 |
+| last180d | 2026-06-19 | 2 | 56 | 46 | 20 | 10 | 79 |
+| 360d | 2025-12-21 | 3 | 70 | 54 | 43 | 20 | 102 |
+| last720d | 2024-12-26 | 5 | 109 | 65 | 128 | 39 | 164 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for zoxide lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:08:08Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:18:06Z._
