@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,093 · **Forks**: 1,059 · **Open issues**: 767 · **Contributors**: 122
+- **Stars**: 41,112 · **Forks**: 1,058 · **Open issues**: 767 · **Contributors**: 122
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 312 · **Open PRs**: 70 · **Closed issues**: 665 · **Open issues**: 102 · **Commits**: 680
+- **Releases**: 39 · **Merged PRs**: 312 · **Open PRs**: 69 · **Closed issues**: 666 · **Open issues**: 101 · **Commits**: 680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 12 | 16 | 1 | 5 | 18 |
-| last60d | 2026-10-19 | 1 | 28 | 23 | 5 | 7 | 37 |
-| 90d | 2026-09-19 | 1 | 41 | 33 | 8 | 9 | 45 |
-| last180d | 2026-06-21 | 2 | 56 | 46 | 20 | 11 | 79 |
-| 360d | 2025-12-23 | 3 | 70 | 54 | 43 | 21 | 102 |
-| last720d | 2024-12-28 | 5 | 109 | 65 | 126 | 40 | 164 |
+| 30d | 2026-11-19 | 1 | 12 | 15 | 2 | 4 | 18 |
+| last60d | 2026-10-20 | 1 | 27 | 21 | 6 | 6 | 37 |
+| 90d | 2026-09-20 | 1 | 41 | 32 | 9 | 8 | 45 |
+| last180d | 2026-06-22 | 2 | 55 | 45 | 21 | 10 | 79 |
+| 360d | 2025-12-24 | 3 | 70 | 53 | 44 | 20 | 102 |
+| last720d | 2024-12-29 | 5 | 109 | 64 | 127 | 39 | 164 |
 
 ## Release assets
 
@@ -87,6 +87,25 @@ Lowest-scoring checks:
 | [zoxide_0.11.0-1_i386.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_i386.deb) | 494.6 KiB | `runtime/deb/i386` |
 | [zoxide_0.11.0-1_riscv64.deb](https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide_0.11.0-1_riscv64.deb) | 430.7 KiB | `runtime/deb/riscv64` |
 
+## Distribution status
+
+Reported by **168** distros on [repology.org](https://repology.org/project/zoxide). **46** are ✅ on the latest upstream release, **95** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.11.0` | ✅ latest |
+| Debian 14 | `0.11.0` | ✅ latest |
+| Debian 13 | `0.9.7` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.9.8` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9.3` | ⚠️ outdated |
+| Arch | `0.11.0` | ✅ latest |
+| Homebrew | `0.11.0` | ✅ latest |
+| Fedora rawhide | `0.9.9` | ⚠️ outdated |
+| Nix unstable | `0.11.0` | ✅ latest |
+| Void | `0.11.0` | ✅ latest |
+| Alpine edge | `0.9.9` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.11.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for zoxide lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `zoxide` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +115,4 @@ Install metadata for zoxide lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:15:28Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:08:33Z._
